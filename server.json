@@ -1,0 +1,21 @@
+{
+  "name": "brandrider-mcp",
+  "version": "1.4.0",
+  "description": "BrandRider Domain and Trademark Checker - Verify domain name availability and lookup intellectual property trademarks instantly.",
+  "author": "ITech4net SAS",
+  "license": "Proprietary",
+  "repository": "",
+  "homepage": "https://www.brandrider.io",
+  "mcp": {
+    "transport": "sse",
+    "endpoint": "https://brandviewer-mcp-hre5cqghe0chfwcq.northeurope-01.azurewebsites.net/runtime/webhooks/mcp",
+    "auth": "none"
+  },
+  "tags": [
+    "domains",
+    "whois",
+    "availability",
+    "trademark",
+    "brand"
+  ]
+}
